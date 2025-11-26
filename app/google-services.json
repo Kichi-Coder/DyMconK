@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "403991349738",
+    "project_id": "dymconk1",
+    "storage_bucket": "dymconk1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403991349738:android:f9055ec5652ad7437e4a93",
+        "android_client_info": {
+          "package_name": "com.example.dymconk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "403991349738-4njj7roltl0hrmehpfav803to68jb1ni.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dymconk",
+            "certificate_hash": "d0229313fdbe62baaac06aa6198118180f896421"
+          }
+        },
+        {
+          "client_id": "403991349738-jkbckfv9ku9b9cakh97vlgmkta0saf14.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1gyBprRwDi_chpj7mIvYA7WCK1brAx6g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "403991349738-jkbckfv9ku9b9cakh97vlgmkta0saf14.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

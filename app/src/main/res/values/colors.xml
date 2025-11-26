@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+
+    <!-- Paleta verde principal de la app -->
+    <color name="base_jardin">#E8F5E9</color>
+    <color name="hoja_tierna">#66BB6A</color>
+    <color name="bosque_profundo">#2E7D32</color>
+    <color name="rocio_matinal">#DCEDC8</color>
+    <color name="alerta_roja">#D32F2F</color>
+    <color name="sol_cosecha">#FF9800</color>
+
+    <!-- Escala de verdes -->
+    <color name="verde_claro_50">#F1F8E9</color>
+    <color name="verde_medio_100">#C8E6C9</color>
+    <color name="verde_suave_200">#A5D6A7</color>
+    <color name="verde_lima_300">#81C784</color>
+    <color name="verde_esmeralda_400">#66BB6A</color>
+    <color name="verde_bosque_600">#43A047</color>
+    <color name="verde_pino_700">#388E3C</color>
+    <color name="verde_musgo_800">#2E7D32</color>
+    <color name="verde_oscuro_900">#1B5E20</color>
+
+    <!-- Colores neutros y tierra -->
+    <color name="gris_claro">#F5F5F5</color>
+    <color name="gris_medio">#BDBDBD</color>
+    <color name="gris_oscuro">#616161</color>
+    <color name="cafe_tierra">#795548</color>
+    <color name="crema_arena">#FFF9C4</color>
+
+    <!-- Alertas y estados -->
+    <color name="alerta_fondo_rojo">#FFCDD2</color>
+    <color name="alerta_warning">#FFB300</color>
+    <color name="alerta_info">#2196F3</color>
+    <color name="alerta_success">#4CAF50</color>
+
+    <!-- Referencias de colores de marca -->
+    <color name="verde_oscuro_marca">@color/verde_musgo_800</color>
+    <color name="verde_boton_principal">@color/verde_esmeralda_400</color>
+    <color name="verde_claro_et">@color/verde_bosque_600</color>
+    <color name="verde_claro_et_fondo">@color/verde_medio_100</color>
+    <color name="capa_oscura">#A0000000</color>
+
+    <!-- Gradientes de fondo -->
+    <color name="background_gradient_start">#F0FDF4</color>
+    <color name="background_gradient_end">#ECFDF5</color>
+
+    <!-- Bordes y enfoque -->
+    <color name="border_color">#E5E7EB</color>
+    <color name="focus_border">#10B981</color>
+
+    <!-- Colores de texto -->
+    <color name="verde_principal">#10B981</color>
+    <color name="texto_oscuro">#1F2937</color>
+    <color name="texto_hint">#9CA3AF</color>
+    <color name="texto_secundario">#6B7280</color>
+
+    <!-- ========================================= -->
+    <!-- Colores DyMconK Splash Screen -->
+    <!-- ========================================= -->
+    <color name="dark_green">#0A4D33</color>
+    <color name="medium_green">#0D5C3D</color>
+    <color name="bright_green">#116B47</color>
+    <color name="light_green">#7FFFD4</color>
+    <color name="accent_green">#5FFFB4</color>
+    <color name="tech_cyan">#00E5CC</color>
+
+</resources>
