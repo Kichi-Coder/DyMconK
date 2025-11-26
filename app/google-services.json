@@ -14,6 +14,7 @@
       },
       "oauth_client": [
         {
+<<<<<<< HEAD
           "client_id": "403991349738-2hiu4i0l4r43tq86sgaicvj0r7qvgbuq.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
@@ -22,6 +23,8 @@
           }
         },
         {
+=======
+>>>>>>> 607320b2c648afbac2e443847d5cff3b35307944
           "client_id": "403991349738-4njj7roltl0hrmehpfav803to68jb1ni.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
