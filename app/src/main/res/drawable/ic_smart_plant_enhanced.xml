@@ -1,0 +1,93 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Hoja inferior izquierda -->
+    <path
+        android:fillColor="#7FFFD4"
+        android:strokeColor="#5FFFB4"
+        android:strokeWidth="1.5"
+        android:pathData="M 50,55 Q 30,45 20,30 Q 18,35 22,42 Q 35,52 50,60 Z" />
+
+    <!-- Hoja inferior derecha -->
+    <path
+        android:fillColor="#7FFFD4"
+        android:strokeColor="#5FFFB4"
+        android:strokeWidth="1.5"
+        android:pathData="M 50,55 Q 70,45 80,30 Q 82,35 78,42 Q 65,52 50,60 Z" />
+
+    <!-- Hoja superior izquierda -->
+    <path
+        android:fillColor="#5FFFB4"
+        android:strokeColor="#00E5CC"
+        android:strokeWidth="1.2"
+        android:pathData="M 50,45 Q 35,40 28,28 Q 27,32 30,38 Q 40,45 50,50 Z" />
+
+    <!-- Hoja superior derecha -->
+    <path
+        android:fillColor="#5FFFB4"
+        android:strokeColor="#00E5CC"
+        android:strokeWidth="1.2"
+        android:pathData="M 50,45 Q 65,40 72,28 Q 73,32 70,38 Q 60,45 50,50 Z" />
+
+    <!-- Tallo principal -->
+    <path
+        android:fillColor="#5FFFB4"
+        android:pathData="M 48,60 L 48,85 L 52,85 L 52,60 Z" />
+
+    <!-- Líneas de nervios hoja izquierda -->
+    <path
+        android:strokeColor="#0D5C3D"
+        android:strokeWidth="0.8"
+        android:pathData="M 50,50 L 35,38" />
+
+    <!-- Líneas de nervios hoja derecha -->
+    <path
+        android:strokeColor="#0D5C3D"
+        android:strokeWidth="0.8"
+        android:pathData="M 50,50 L 65,38" />
+
+    <!-- Sensor izquierdo (círculo con path) -->
+    <path
+        android:fillColor="#00E5CC"
+        android:pathData="M 30,35 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0" />
+
+    <!-- Sensor derecho (círculo con path) -->
+    <path
+        android:fillColor="#00E5CC"
+        android:pathData="M 70,35 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0" />
+
+    <!-- Línea de conexión izquierda -->
+    <path
+        android:strokeColor="#00E5CC"
+        android:strokeWidth="0.5"
+        android:strokeLineCap="round"
+        android:pathData="M 30,35 L 45,45" />
+
+    <!-- Línea de conexión derecha -->
+    <path
+        android:strokeColor="#00E5CC"
+        android:strokeWidth="0.5"
+        android:strokeLineCap="round"
+        android:pathData="M 70,35 L 55,45" />
+
+    <!-- Mini circuito en tallo izquierdo -->
+    <path
+        android:strokeColor="#00E5CC"
+        android:strokeWidth="0.6"
+        android:pathData="M 48,70 L 44,70 L 44,72 L 48,72" />
+
+    <!-- Mini circuito en tallo derecho -->
+    <path
+        android:strokeColor="#00E5CC"
+        android:strokeWidth="0.6"
+        android:pathData="M 52,70 L 56,70 L 56,72 L 52,72" />
+
+    <!-- Punto central del circuito -->
+    <path
+        android:fillColor="#00E5CC"
+        android:pathData="M 50,71 m -1.2,0 a 1.2,1.2 0 1,0 2.4,0 a 1.2,1.2 0 1,0 -2.4,0" />
+
+</vector>

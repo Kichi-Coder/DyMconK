@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DyMconK App</string>
+    <string name="app_name_formal">DyMconK</string>
+
+    <string name="title_login">Bienvenido de nuevo</string>
+    <string name="hint_email">Correo Electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="button_login">Iniciar Sesión</string>
+    <string name="link_forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="link_register">¿No tienes cuenta? Regístrate aquí</string>
+
+    <string name="title_create_account">Crear Cuenta</string>
+    <string name="hint_full_name">Nombre Completo</string>
+    <string name="hint_age">Edad</string>
+    <string name="button_register">Registrarme</string>
+    <string name="link_go_to_login">¿Ya tienes cuenta? Inicia Sesión</string>
+
+    <string name="desc_background_image">Fondo con imagen de hojas verdes</string>
+
+    <string name="titulo_dashboard">Dashboard DyMconK</string>
+    <string name="subtitulo_bienvenida">Administra tus plantas y huertos</string>
+    <string name="seccion_agregar_nuevo">Agregar Nuevo</string>
+    <string name="seccion_mis_cultivos">Mis Cultivos</string>
+
+    <string name="bienvenido_de_vuelta">¡Bienvenido de vuelta!</string>
+    <string name="bienvenido_de_vuelta_con_nombre">¡Bienvenido, %1$s!</string>
+
+    <string name="card_agregar_planta_titulo">Agregar\nPlanta</string>
+    <string name="card_agregar_planta_subtitulo">Individual</string>
+    <string name="card_agregar_huerto_titulo">Agregar\nHuerto</string>
+    <string name="card_agregar_huerto_subtitulo">o Zona</string>
+    <string name="btn_ver_cultivos">Ver Mis Cultivos</string>
+    <string name="subtitulo_ver_cultivos">Revisa el estado de tus plantas</string>
+
+    <string name="desc_logo_app">Logo de la aplicación DyMconK</string>
+    <string name="desc_icono_perfil">Botón para ver y editar el perfil de usuario</string>
+    <string name="desc_icono_agregar_planta">Ícono de agregar planta individual</string>
+    <string name="desc_icono_agregar_huerto">Ícono de agregar huerto o zona</string>
+    <string name="desc_icono_ver_cultivos">Ícono de lista de cultivos</string>
+
+    <string name="titulo_mi_perfil">Mi Perfil</string>
+    <string name="label_nombre">Nombre</string>
+    <string name="label_email">Correo Electrónico</string>
+    <string name="label_edad">Edad</string>
+
+    <string name="perfil_nombre_ejemplo">Usuario DyMconK</string>
+    <string name="perfil_email_ejemplo">test@dymconk.com</string>
+    <string name="perfil_edad_ejemplo">25 años</string>
+
+    <string name="btn_ver_perfil">Ver Perfil</string>
+    <string name="btn_cambiar_foto">Cambiar Foto</string>
+    <string name="btn_cerrar_sesion">Cerrar Sesión</string>
+
+    <string name="desc_imagen_perfil">Imagen de perfil de usuario</string>
+    <string name="desc_icono_nombre">Ícono de nombre</string>
+    <string name="desc_icono_email">Ícono de correo electrónico</string>
+    <string name="desc_icono_edad">Ícono de edad</string>
+    <string name="desc_icono_cambiar_foto">Ícono de cámara para cambiar foto</string>
+    <string name="desc_icono_cerrar_sesion">Ícono de cierre de sesión</string>
+
+    <string name="titulo_mis_cultivos">Mis Cultivos</string>
+    <string name="buscar">Buscar</string>
+    <string name="btn_agregar_planta">Agregar Planta</string>
+    <string name="volver">Volver</string>
+
+    <string name="contador_plantas">0 plantas registradas</string>
+    <string name="x_cultivos_registrados">%1$d cultivos registrados</string>
+    <string name="estado_vacio_titulo">No hay cultivos aún</string>
+    <string name="estado_vacio_descripcion">Comienza agregando tu primera\nplanta o huerto desde el dashboard</string>
+
+    <string name="desc_icono_buscar">Botón para buscar y filtrar cultivos</string>
+    <string name="desc_icono_info_vacio">Ícono informativo de lista vacía</string>
+    <string name="desc_fab_agregar">Botón flotante para agregar un nuevo cultivo</string>
+
+    <string name="detalle_del_huerto">Detalle del Huerto</string>
+    <string name="detalle_de_la_planta">Detalle de la Planta</string>
+
+    <string name="dimension_hint">Tamaño o Dimensión (m²)</string>
+    <string name="cultivo_anterior_hint">Cultivo Anterior</string>
+    <string name="fecha_siembra_hint">Fecha de Siembra o Creación</string>
+    <string name="tamano_hint">Tamaño Maseta / Dimensión</string>
+    <string name="lugar_hint">Lugar / Cultivo Anterior</string>
+    <string name="fecha_adquisicion_hint">Fecha Adquisición / Siembra</string>
+    <string name="fecha_cosecha_hint">Fecha Cosecha Estimada</string>
+    <string name="detalle_del_cultivo">Detalle del Cultivo</string>
+    <string name="mas_opciones">Más opciones</string>
+    <string name="monitoreo_arduino">Monitoreo Arduino</string>
+    <string name="online_estado">ONLINE</string>
+    <string name="temperatura_titulo">Temperatura</string>
+    <string name="humedad_titulo">Humedad</string>
+    <string name="alerta_humedad_baja">¡Humedad baja! Necesita Riego.</string>
+    <string name="info_cultivo_titulo">Información del Cultivo</string>
+
+    <string name="nombre_hint">Nombre del Cultivo</string>
+
+
+    <string name="btn_actualizar">Actualizar Información</string>
+    <string name="btn_eliminar">Eliminar Cultivo</string>
+
+    <string name="desc_icono_volver">Botón para volver a la pantalla anterior</string>
+    <string name="desc_icono_opciones">Menú de opciones adicionales</string>
+    <string name="desc_icono_monitor">Ícono de monitoreo</string>
+    <string name="desc_icono_temperatura">Ícono de temperatura</string>
+    <string name="desc_icono_humedad">Ícono de humedad</string>
+    <string name="desc_icono_alerta">Ícono de alerta de riego</string>
+    <string name="desc_icono_info">Ícono de información de cultivo</string>
+
+    <string name="subtexto_inferior">Mantén un registro de todas tus plantas 🌱</string>
+
+    <string name="title_registrar_planta">Registrar Planta</string>
+    <string name="subtitle_registrar_planta">Agrega una nueva planta a tu colección</string>
+    <string name="label_nombre_planta">Nombre de la Planta</string>
+    <string name="hint_nombre_planta">Ej: Mi Ficus</string>
+    <string name="label_tamano_maceta">Tamaño de Maceta</string>
+    <string name="label_ubicacion">Ubicación</string>
+    <string name="label_fecha_adquisicion">Fecha de Adquisición</string>
+    <string name="hint_fecha_adquisicion">DD / MM / AAAA</string>
+    <string name="btn_guardar_planta">Guardar Planta</string>
+
+    <string name="title_registrar_huerto">Registrar Huerto</string>
+    <string name="subtitle_registrar_huerto">Organiza una nueva zona de cultivo</string>
+    <string name="label_nombre_huerto">Nombre de la Zona o Huerto</string>
+    <string name="hint_nombre_huerto">Ej: Huerto Terraza Sur</string>
+    <string name="label_dimension">Tamaño o Dimensión (m²)</string>
+    <string name="label_cultivo_anterior">Cultivo Anterior</string>
+    <string name="label_fecha_siembra">Fecha de Siembra o Creación</string>
+    <string name="label_fecha_cosecha_estimada">Fecha Cosecha Estimada</string>
+    <string name="btn_guardar_huerto">Guardar Huerto</string>
+
+    <string name="desc_icono_hoja_grande">Ícono decorativo de hoja</string>
+    <string name="desc_icono_regla">Ícono de regla para tamaño</string>
+    <string name="desc_icono_ubicacion">Ícono de ubicación</string>
+    <string name="desc_icono_calendario">Ícono de calendario</string>
+    <string name="desc_icono_check">Ícono de guardar</string>
+    <string name="desc_icono_zona">Ícono de zona de cultivo</string>
+    <string name="desc_icono_dimension">Ícono de dimensión o tamaño</string>
+    <string name="desc_icono_historial">Ícono de historial de cultivo</string>
+    <string name="desc_icono_siembra">Ícono de siembra</string>
+    <string name="desc_icono_cosecha">Ícono de cosecha</string>
+    <string name="guardando_huerto_progress">Guardando...</string>
+
+
+    <string name="button_google_signin">Continuar con Google</string>
+    <string name="btn_guardar_cambios">Guardar Cambios</string>
+</resources>
