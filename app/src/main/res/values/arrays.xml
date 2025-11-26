@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Opciones para el Spinner de Tamaño de Maseta -->
+    <string-array name="array_tamano_maseta">
+        <item>Maseta Pequeña</item>
+        <item>Maseta Mediana</item>
+        <item>Maseta Grande</item>
+    </string-array>
+
+    <!-- Opciones para el Spinner de Lugar de la Planta -->
+    <string-array name="array_lugar_planta">
+        <item>Casa</item>
+        <item>Oficina</item>
+        <item>Sala</item>
+        <item>Bajo Techo</item>
+        <item>Exterior</item>
+    </string-array>
+
+    <string-array name="tamanos_maceta">
+        <item>Selecciona un tamaño</item>
+        <item>Pequeña (10-15 cm)</item>
+        <item>Mediana (20-30 cm)</item>
+        <item>Grande (35-50 cm)</item>
+        <item>Extra Grande (50+ cm)</item>
+    </string-array>
+
+    <string-array name="lugares">
+        <item>Selecciona una ubicación</item>
+        <item>Sala</item>
+        <item>Cocina</item>
+        <item>Dormitorio</item>
+        <item>Balcón</item>
+        <item>Jardín</item>
+        <item>Oficina</item>
+    </string-array>
+
+</resources>
